@@ -1,6 +1,6 @@
 Welcome to the linkvisitor wiki!
 
-The Link Visior extension for Firefox provides the ability  to add single or multiple links to the browser history, making them appear visited, without having to actually visit them.  It also allows them to be removed from the history.  
+The [Link Visior extension for Firefox](https://addons.mozilla.org/en-US/firefox/addon/link-visitor-3/) provides the ability  to add single or multiple links to the browser history, making them appear visited, without having to actually visit them.  It also allows them to be removed from the history.  
 
 > **Note:**
 > For this extension to work, Firefox's privacy settings must be set a minimum of  'Remember my browsing and download history', and the `about:config` option `layout.css.visited_links_enabled` must be set to true.
