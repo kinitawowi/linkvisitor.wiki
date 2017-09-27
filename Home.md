@@ -1,6 +1,6 @@
 Welcome to the linkvisitor wiki!
 
-**This plugin has been replaced with an updated [WebExtension version](https://github.com/kinitawowi/linkviitor-firefox) (as required by Firefox > v57 )**
+**This plugin has been replaced with an updated [WebExtension version](https://github.com/kinitawowi/linkvisitor-firefox) (as required by Firefox > v57 )**
 
 
 The [Link Visitor extension for Firefox](https://addons.mozilla.org/en-US/firefox/addon/link-visitor-3/) provides the ability  to add single or multiple links to the browser history, making them appear visited, without having to actually visit them.  It also allows them to be removed from the history.  
